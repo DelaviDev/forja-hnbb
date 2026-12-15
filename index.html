@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forja de imagens (beta)</title>
+    <meta name="description" content="A professional AI image generation and editing studio. Describe your idea, choose a style, and let the AI forge your artwork. You can also edit existing images with powerful AI tools." />
+    <meta property="og:title" content="Forja de imagens (beta)" />
+    <meta property="og:description" content="A professional AI image generation and editing studio. Describe your idea, choose a style, and let the AI forge your artwork. You can also edit existing images with powerful AI tools." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                black: '#0a0a0c',
+                carbon: '#121215',
+                charcoal: '#18181c',
+                graphite: '#24242a',
+                steel: '#71717a',
+                slate: '#8e8e93',
+                crimson: '#e50914',
+                scarlet: '#ff1e27',
+                ruby: '#990000',
+                darkred: '#450a0a',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom scrollbars matching the crimson-carbon palette */
+      ::-webkit-scrollbar {
+        width: 7px;
+        height: 7px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0a0a0c;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #24242a;
+        border-radius: 4px;
+        border: 1px solid #363640;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #e50914;
+      }
+      @keyframes fade-in {
+        from { opacity: 0; transform: translateY(-8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fade-in {
+        animation: fade-in 0.25s ease-out forwards;
+      }
+      @media (min-width: 1024px) {
+        html, body {
+          overflow: hidden;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-[#0a0a0c] text-gray-100 selection:bg-red-600 selection:text-white">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

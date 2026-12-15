@@ -1,0 +1,8 @@
+{
+  "name": "Forja de imagens (beta)",
+  "description": "A professional AI image generation and editing studio. Describe your idea, choose a style, and let the AI forge your artwork. You can also edit existing images with powerful AI tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
